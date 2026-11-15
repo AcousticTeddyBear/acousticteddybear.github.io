@@ -4,7 +4,6 @@ import * as gh from "./github.js";
 import { parseGoal, parseSource } from "./parse.js";
 import {
   loadingNode,
-  phasePlan,
   renderChecks,
   renderFeatures,
   renderIssues,
@@ -134,13 +133,12 @@ function showBanner(messages) {
 
 const kindOf = (err) => (err instanceof gh.ApiError ? err.kind : "other");
 
-// The specs of the phases Insights shows, for their goals. Never rejects:
-// returns [path, { text } or { error }] pairs.
+// Every phase's spec, for its goal: Insights shows some, and the Phases tab shows
+// each one when its row opens. Never rejects: returns [path, { text } or { error }] pairs.
 async function loadPhaseSpecs(readmeText) {
   const { rows } = parseSource("phases", { text: readmeText });
   if (!rows) return [];
-  const { done, open, next } = phasePlan(rows);
-  const paths = [...new Set([...done, ...open, ...next].map(specPath).filter(Boolean))];
+  const paths = [...new Set(rows.map(specPath).filter(Boolean))];
   const settled = await Promise.allSettled(paths.map((p) => gh.fetchFile(p)));
   return paths.map((p, i) => [p, settled[i].status === "fulfilled" ? { text: settled[i].value } : { error: settled[i].reason }]);
 }

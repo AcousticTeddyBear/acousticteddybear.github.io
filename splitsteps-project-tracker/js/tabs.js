@@ -109,55 +109,52 @@ function filtered({ key, rows, filters, drawRows }) {
   return bar;
 }
 
-// columns: [{ label, cell(row) }]. filters: as for filtered().
-// detail(row) returns a node shown under the row when its Details control is opened.
-function tableView({ key, columns, rows, filters = [], detail }) {
-  const tbody = el("tbody");
-
-  function drawRows(shown) {
-    tbody.replaceChildren();
-    for (const row of shown) {
-      const tr = el("tr");
-      for (const col of columns) {
-        tr.append(el("td", { dataset: { label: col.label } }, col.cell(row)));
-      }
-      tbody.append(tr);
-      if (detail) {
-        const panel = el("tr", { class: "detail", hidden: true }, el("td", { colspan: columns.length + 1 }, detail(row)));
-        const button = el(
-          "button",
-          { type: "button", "aria-expanded": "false", class: "details-button" },
-          "Details",
-        );
-        button.addEventListener("click", () => {
-          const open = panel.hidden;
-          panel.hidden = !open;
-          button.setAttribute("aria-expanded", String(open));
-          button.textContent = open ? "Hide details" : "Details";
-        });
-        tr.append(el("td", {}, button));
-        tbody.append(panel);
-      }
-    }
-  }
-
-  const bar = filtered({ key, rows, filters, drawRows });
-  const head = el(
-    "tr",
-    {},
-    columns.map((c) => el("th", { scope: "col" }, c.label)),
-    detail ? el("th", { scope: "col" }, "Details") : null,
-  );
-  return el(
+// One collapsed row per record: only its title and status badges. Tapping it opens
+// the description (lead) first, then the other fields, and tapping again closes it.
+// Several rows can be open at once. A long title is cut to two lines until it opens.
+function itemRow({ id, title, badges = [], lead, details = [], extra }) {
+  const panel = el(
     "div",
-    { class: "table-view" },
-    bar,
-    el("table", { class: "data-table" }, el("thead", {}, head), tbody),
+    { class: "item-panel", id, hidden: true },
+    lead ? el("p", { class: "item-lead" }, lead) : null,
+    details.length
+      ? el(
+          "dl",
+          { class: "item-details" },
+          details.flatMap(([label, value]) => [el("dt", {}, label), el("dd", {}, value || "—")]),
+        )
+      : null,
+    extra || null,
   );
+  const button = el(
+    "button",
+    { type: "button", class: "item-row", "aria-expanded": "false", "aria-controls": id },
+    el("span", { class: "item-chevron", "aria-hidden": "true" }),
+    el("span", { class: "item-title" }, title),
+    el("span", { class: "item-badges" }, badges),
+  );
+  button.addEventListener("click", () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    button.setAttribute("aria-expanded", String(open));
+  });
+  return el("li", {}, button, panel);
 }
 
-const plain = (name) => (row) => row.cells[name];
-const col = (label, cell) => ({ label, cell: cell || plain(label) });
+// A filtered list of itemRow()s. filters: as for filtered(). item(row) returns itemRow()'s options.
+function itemList({ key, rows, filters = [], item }) {
+  const list = el("ul", { class: "item-list" });
+  const bar = filtered({
+    key,
+    rows,
+    filters,
+    drawRows: (shown) =>
+      list.replaceChildren(...shown.map((r) => itemRow({ id: `tk-${key}-${rows.indexOf(r)}`, ...item(r) }))),
+  });
+  return el("div", { class: "table-view" }, bar, list);
+}
+
+const joined = (...parts) => parts.filter(Boolean).join(" · ");
 
 function section(title, data, body) {
   return el("section", {}, el("h2", {}, title), warningList(data.warnings), data.rows ? body : null);
@@ -401,15 +398,23 @@ export function renderPhases(model) {
   return section(
     "Phases",
     d,
-    tableView({
+    itemList({
       key: "phases",
       rows: d.rows || [],
-      columns: [
-        col("Phase", phaseLink),
-        col("Status", (r) => badge(r.cells.Status, ALLOWED.phaseStatus)),
-        col("Updated"),
-        col("Notes"),
-      ],
+      item: (r) => {
+        const target = linkTarget(r.raw.Name);
+        const [path, heading] = target ? target.split("#") : [];
+        return {
+          title: `${r.cells.Phase} ${r.cells.Name}`.trim(),
+          badges: [badge(r.cells.Status, ALLOWED.phaseStatus)],
+          lead: goalOf(model, r) || "No goal found in the spec.",
+          details: [
+            ["Updated", r.cells.Updated],
+            ["Notes", r.cells.Notes],
+          ],
+          extra: target ? el("a", { class: "item-link", href: docHash(path, heading) }, "Open the spec") : null,
+        };
+      },
     }),
   );
 }
@@ -422,16 +427,18 @@ export function renderIssues(model) {
   if (d.rows) {
     const rows = [...d.rows.filter((r) => r.cells.Status === "Open"), ...d.rows.filter((r) => r.cells.Status !== "Open")];
     body = rows.length
-      ? tableView({
+      ? itemList({
           key: "issues",
           rows,
-          columns: [
-            col("#"),
-            col("Issue"),
-            col("Where"),
-            col("Status", (r) => badge(r.cells.Status, ALLOWED.issueStatus, { issue: true })),
-            col("Notes"),
-          ],
+          // The Issue cell is the description, so the title opens to show all of it.
+          item: (r) => ({
+            title: joined(r.cells["#"], r.cells.Issue),
+            badges: [badge(r.cells.Status, ALLOWED.issueStatus, { issue: true })],
+            details: [
+              ["Where", r.cells.Where],
+              ["Notes", r.cells.Notes],
+            ],
+          }),
         })
       : el("p", {}, "No issues recorded.");
   }
@@ -440,18 +447,6 @@ export function renderIssues(model) {
 
 // ---- Checks ----------------------------------------------------------------
 
-function checkDetail(row) {
-  const block = (label, text) =>
-    el("div", { class: "detail-block" }, el("h4", {}, label), el("p", {}, text || "—"));
-  return el(
-    "div",
-    { class: "detail-body" },
-    block("Why it matters", row.cells["Why it matters"]),
-    block("How to check", row.cells["How to check"]),
-    block("Result", row.cells.Result),
-  );
-}
-
 export function renderChecks(model) {
   const d = model.checks;
   const rows = d.rows || [];
@@ -459,18 +454,21 @@ export function renderChecks(model) {
     "Checks",
     d,
     rows.length
-      ? tableView({
+      ? itemList({
           key: "checks",
           rows,
-          columns: [
-            col("#"),
-            col("Type", (r) => r.type),
-            col("Check"),
-            col("Phase"),
-            col("Status", (r) => badge(r.cells.Status, ALLOWED.checkStatus)),
-          ],
           filters: [{ id: "status", label: "Status", get: (r) => r.cells.Status, order: ALLOWED.checkStatus }],
-          detail: checkDetail,
+          item: (r) => ({
+            title: joined(r.cells["#"], r.cells.Check),
+            badges: [badge(r.cells.Status, ALLOWED.checkStatus)],
+            lead: r.cells["Why it matters"],
+            details: [
+              ["Type", r.type],
+              ["Phase", r.cells.Phase],
+              ["How to check", r.cells["How to check"]],
+              ["Result", r.cells.Result],
+            ],
+          }),
         })
       : null,
   );
@@ -478,51 +476,37 @@ export function renderChecks(model) {
 
 // ---- Features --------------------------------------------------------------
 
-const FEATURE_DETAILS = ["What it adds", "Group", "Commitment", "Build it when"];
-
-// One short row per feature. The row is a button; tapping it opens the rest under it.
-function featureItem(row, index) {
-  const id = `tk-feature-${index}`;
-  const details = el(
-    "dl",
-    { class: "feature-details", id, hidden: true },
-    FEATURE_DETAILS.flatMap((label) => [el("dt", {}, label), el("dd", {}, row.cells[label] || "—")]),
-  );
-  const tier = row.cells.Tier;
-  const button = el(
-    "button",
-    { type: "button", class: "feature-row", "aria-expanded": "false", "aria-controls": id },
-    el("span", { class: "feature-chevron", "aria-hidden": "true" }),
-    el("span", { class: "feature-name" }, row.cells.Feature || "(no name)"),
-    el(
-      "span",
-      { class: "feature-badges" },
-      tier ? el("span", { class: `badge badge-${ALLOWED.tier.includes(tier) ? "neutral" : "danger"}` }, tier) : null,
-      badge(row.cells["Build status"], ALLOWED.buildStatus),
-    ),
-  );
-  button.addEventListener("click", () => {
-    const open = details.hidden;
-    details.hidden = !open;
-    button.setAttribute("aria-expanded", String(open));
-  });
-  return el("li", {}, button, details);
-}
-
 export function renderFeatures(model) {
   const d = model.features;
   const rows = d.rows || [];
   if (!rows.length) return section("Features", d, null);
-  const list = el("ul", { class: "feature-list" });
-  const bar = filtered({
-    key: "features",
-    rows,
-    filters: [
-      { id: "tier", label: "Tier", get: (r) => r.cells.Tier, order: ALLOWED.tier },
-      { id: "group", label: "Group", get: (r) => r.cells.Group },
-      { id: "build", label: "Build status", get: (r) => r.cells["Build status"], order: ALLOWED.buildStatus },
-    ],
-    drawRows: (shown) => list.replaceChildren(...shown.map((r) => featureItem(r, rows.indexOf(r)))),
-  });
-  return section("Features", d, el("div", { class: "table-view" }, bar, list));
+  return section(
+    "Features",
+    d,
+    itemList({
+      key: "features",
+      rows,
+      filters: [
+        { id: "tier", label: "Tier", get: (r) => r.cells.Tier, order: ALLOWED.tier },
+        { id: "group", label: "Group", get: (r) => r.cells.Group },
+        { id: "build", label: "Build status", get: (r) => r.cells["Build status"], order: ALLOWED.buildStatus },
+      ],
+      item: (r) => {
+        const tier = r.cells.Tier;
+        return {
+          title: r.cells.Feature || "(no name)",
+          badges: [
+            tier ? el("span", { class: `badge badge-${ALLOWED.tier.includes(tier) ? "neutral" : "danger"}` }, tier) : null,
+            badge(r.cells["Build status"], ALLOWED.buildStatus),
+          ],
+          lead: r.cells["What it adds"],
+          details: [
+            ["Group", r.cells.Group],
+            ["Commitment", r.cells.Commitment],
+            ["Build it when", r.cells["Build it when"]],
+          ],
+        };
+      },
+    }),
+  );
 }

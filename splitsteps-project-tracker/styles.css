@@ -561,53 +561,9 @@ select {
   color: var(--brand-purple-medium);
 }
 
-.data-table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  background: var(--white);
-  border: 1px solid var(--border);
-}
-
-.data-table th {
-  position: sticky;
-  top: var(--top-h);
-  z-index: 1;
-  background: var(--tint);
-  font-weight: 600;
-  text-align: left;
-  padding: 8px 10px;
-  border-bottom: 2px solid var(--brand-purple);
-}
-
-.data-table td {
-  padding: 8px 10px;
-  border-bottom: 1px solid var(--border);
-  vertical-align: top;
-}
-
-.data-table tr:last-child > td {
-  border-bottom: 0;
-}
-
-.detail-body {
-  display: grid;
-  gap: 8px;
-}
-
-.detail-block h4 {
-  margin: 0;
-  font-size: 0.85rem;
-  color: var(--brand-purple-medium);
-  text-transform: uppercase;
-}
-
-.detail-block p {
-  margin: 0;
-}
-
-/* Features: one short row per feature; tapping it opens the rest. */
-.feature-list {
+/* Phases, Issues, Checks and Features: one collapsed row per record, with only
+   its title and status. Tapping it opens the description first, then the rest. */
+.item-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -615,11 +571,11 @@ select {
   border: 1px solid var(--border);
 }
 
-.feature-list > li + li {
+.item-list > li + li {
   border-top: 1px solid var(--border);
 }
 
-.feature-row {
+.item-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -636,16 +592,16 @@ select {
   cursor: pointer;
 }
 
-.feature-row:hover {
+.item-row:hover {
   background: var(--tint-light);
 }
 
-.feature-row:focus-visible {
+.item-row:focus-visible {
   outline: 3px solid var(--brand-purple-medium);
   outline-offset: -3px;
 }
 
-.feature-chevron {
+.item-chevron {
   flex: none;
   width: 8px;
   height: 8px;
@@ -656,44 +612,68 @@ select {
   transition: transform 0.15s;
 }
 
-.feature-row[aria-expanded="true"] .feature-chevron {
+.item-row[aria-expanded="true"] .item-chevron {
   transform: rotate(45deg);
 }
 
-.feature-name {
+.item-title {
   flex: 1 1 12rem;
   min-width: 0;
   font-weight: 600;
   overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
-.feature-badges {
+.item-row[aria-expanded="true"] .item-title {
+  display: block;
+}
+
+.item-badges {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.feature-details {
+.item-panel {
+  padding: 0 12px 14px 34px;
+}
+
+.item-panel[hidden] {
+  display: none;
+}
+
+.item-lead {
+  margin: 0 0 12px;
+  max-width: 75ch;
+}
+
+.item-details {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   gap: 6px 16px;
   margin: 0;
-  padding: 2px 12px 14px 34px;
 }
 
-.feature-details[hidden] {
-  display: none;
-}
-
-.feature-details dt {
+.item-details dt {
   font-size: 0.85rem;
   color: var(--brand-purple-medium);
   padding-top: 1px;
 }
 
-.feature-details dd {
+.item-details dd {
   margin: 0;
   overflow-wrap: anywhere;
+}
+
+.item-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 0;
+  min-height: 44px;
 }
 
 /* ---- Docs --------------------------------------------------------------- */
@@ -1072,68 +1052,13 @@ select {
     width: 100%;
   }
 
-  .feature-details {
+  .item-details {
     grid-template-columns: minmax(0, 1fr);
     gap: 2px;
-    padding-left: 34px;
   }
 
-  .feature-details dd + dt {
+  .item-details dd + dt {
     margin-top: 8px;
-  }
-
-  /* The same table, shown as one card per row. */
-  .data-table,
-  .data-table tbody,
-  .data-table tr,
-  .data-table td {
-    display: block;
-  }
-
-  .data-table {
-    background: none;
-    border: 0;
-  }
-
-  .data-table thead {
-    display: none;
-  }
-
-  .data-table tr {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    margin: 0 0 12px;
-    padding: 6px 12px;
-  }
-
-  .data-table tr.detail {
-    margin-top: -6px;
-    border-style: dashed;
-  }
-
-  .data-table td {
-    padding: 6px 0;
-    border: 0;
-  }
-
-  .data-table td[data-label]::before {
-    content: attr(data-label);
-    display: block;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--brand-purple-medium);
-    text-transform: uppercase;
-  }
-
-  .data-table td:empty {
-    display: none;
-  }
-
-  .data-table a {
-    display: inline-block;
-    padding: 10px 0;
-    min-height: 44px;
   }
 
   .docs {
