@@ -21,7 +21,7 @@ desc: Every button and switch, and where it is
 | Sunroof, sunshade, cabin lights | [Roof](#sunroof-and-cabin-lights) |
 | Hood, glovebox, 12V outlet, USB ports | [Hood, glovebox and outlets](#hood-glovebox-and-power-outlets) |
 | Tailgate | [Trunk](keys.html#trunk-power-tailgate) |
-| Fuel door | [Refuel button](charging.html#fuel-and-refueling) |
+| Fuel door | Press the door, after the refuel button if your car has one: [Fuel](charging.html#fuel-and-refueling) |
 | Charging port | Press its cover to open: [Home charging](charging.html#home-charging) |
 | Trip meters (ODO/TRIP) | [Trip meters](driving.html#trip-meters) |
 
@@ -58,7 +58,12 @@ Many switches also have a quick toggle: **swipe down from the top of the touchsc
 
 ## Light stalk and headlight height | Lights
 
-The **left stalk** controls the lights. Turn the **knob at its tip**:
+The **left stalk** controls the lights.
+
+![Light stalk controls](img/light_stalk.webp)
+*1 Turn the knob at the tip to choose the lights · 2 Turn the fog ring for the rear fog light · 3 Push away for high beams (pull toward you to flash) · 4 Up for a right turn, down for a left*
+
+Turn the **knob at its tip** (1):
 
 | Knob position | What's on |
 | --- | --- |
@@ -67,10 +72,10 @@ The **left stalk** controls the lights. Turn the **knob at its tip**:
 | **Position lights** | Small side and tail lights only |
 | **Low beams** | Headlights on |
 
-- **Turn signals:** push the stalk **up for right, down for left**. They cancel by themselves after the turn.
-- **High beams:** with the headlights on, **push the stalk away from you**. Push again to turn them off. For automatic high beams, see [Warnings](assists.html#warnings-and-auto-braking).
+- **Turn signals** (4): push the stalk **up for right, down for left**. They cancel by themselves after the turn.
+- **High beams** (3): with the knob on low beams, **push the stalk away from you**. Push again to turn them off. For automatic high beams, see [Warnings](assists.html#warnings-and-auto-braking).
 - **Flash (overtaking):** pull the stalk toward you and let go.
-- **Rear fog light:** with the headlights on, turn the **fog ring** on the stalk to the fog position.
+- **Rear fog light** (2): with the knob on low beams, turn the **fog ring** to the fog symbol.
 - **Lights left on?** They turn off by themselves **10 seconds** after you turn the car off and close the driver's door (10 minutes if the door stays open).
 - **"Follow me home":** the lights stay on for 10 seconds after you lock up and walk away, and come on when you unlock and walk back. Change the time under Infotainment › Vehicle Settings › Light & ambient.
 

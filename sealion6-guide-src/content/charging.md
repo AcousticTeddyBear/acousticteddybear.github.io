@@ -74,13 +74,13 @@ It runs for **5 hours by default**; change this under Infotainment › New Energ
 The filler door is on the **left side**, so pull up with the pump on your left.
 
 1. Turn the car off.
-2. Press the **refuel button** and wait about **2 seconds** while the tank releases pressure.
+2. **If your car has a refuel button** (picture below), press it and wait about **2 seconds** while the tank releases pressure. The cluster shows a message. The manual says only some cars have this button; if yours doesn't, skip this step.
 3. Press the filler door to open it.
 4. Turn the cap counterclockwise **slowly** and hang it on the filler door. A short hiss is normal; in hot weather, fuel can spray out if you open it too fast.
 5. After filling, screw the cap back on clockwise and close the door.
 
 ![Refuel button and cluster message](img/refuel_1.webp)
-*Press the refuel button (arrow). The cluster shows that tank pressure is being released*
+*On cars that have it: press the refuel button (arrow), and the cluster shows that tank pressure is being released*
 
 ![Opening the fuel cap](img/refuel_3.webp)
 *Open the filler door and turn the cap counterclockwise*

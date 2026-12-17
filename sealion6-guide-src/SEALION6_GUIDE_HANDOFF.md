@@ -29,7 +29,7 @@ sealion6-guide-src/             ← SOURCE: edit things here
   assets/app.js                 ← theme, section chips/#hash, picture zoom, search, offline status
   content/*.md                  ← one Markdown file per topic page (see §5 for the format)
   icon/                         ← app icon drawing (car.svg) and the PNG the build uses (car.png)
-  manual-images/*.png           ← 21 diagrams cropped from the BYD manual (build converts to WebP)
+  manual-images/*.png           ← 24 diagrams cropped from the BYD manual (build converts to WebP)
   tests/check_site.py           ← end-to-end checks in a phone-sized headless browser
 sealion6-guide/                 ← BUILD OUTPUT (what GitHub Pages serves). Never edit by hand.
   .sealion6-build               ← marker: lets build.py safely wipe and regenerate this folder
@@ -215,7 +215,7 @@ Primary source: **BYD Sealion 6 DM-i Owner's Manual (English)**, https://vcsi.sg
 | Warning lights | Parking-system fault light = **brake fluid low / brake fault**; brake + ABS together = stop; HV battery overheating (flashing = leave the car); steering fault; motor coolant; low-voltage system; emission; SRS; power limit; ESC flashing = working; ESC OFF; low oil pressure = engine off at once; powertrain fault; motor overheating; HV battery fault; ABS alone | 43–51, 153–154 (full charts are images from pp. 43–44; **the lights on p. 45 aren't pictured**, so `lights.md` lists them) |
 | Charging | Household socket 220 V 10 A grounded; port anti-theft lock, unplug within 30 s; emergency release cable behind the right trunk panel; reservation charging only with BYD AC chargers; charge right after driving (battery warm), at the red zone, monthly if unused; full charge weekly; full charge + run-down (or dealer capacity test) every 6 months. **The manual conflicts on storage:** 40–60% (p102) vs over 50% (p199), so the site says 50–60%. Over 3 months: 100% first, then down | 84–96, 102, 199 |
 | V2L | Turn off anti-theft, load off first; 5 h default (New Energy › Discharging Settings); engine may start at low battery (automatic with the car on, optional with it off), so not in confined spaces | 98–101 |
-| Fuel | RON 91+ unleaded, E0–E10, never leaded; filler on the left; press refuel button, wait ~2 s | 105 |
+| Fuel | RON 91+ unleaded, E0–E10, never leaded; filler on the left; press refuel button, wait ~2 s, **only "if the switch is equipped"** (PH reviews don't say whether PH cars have it, so the site covers both) | 105 |
 | 12V battery | LFP, kept charged by the car; wake via the front-left door microswitch; jump start only via the terminals in the front fuse box (professional recommended), then run > 15 min; never jump other cars while OK light is off | 103–104 |
 | Tires | 235/50 R19, 250 kPa; check cold (3 h parked or < 1.6 km); hot reads higher, don't deflate; wear bars 1.6 mm | 204, 226 |
 | Flat tire & repair kit | Tools under the trunk floor; triangle 100–200 m; sealant for holes ≤ 6 mm in tread; inflate to 200–320 kPa, ≤ 80 km/h, check after ≤ 10 km; 200–250 = more sealant; gauge zones read from the p221 figure (yellow ≈ 200–250, green ≈ 250–320); replace within 200 km | 219–222 |
@@ -226,6 +226,7 @@ Primary source: **BYD Sealion 6 DM-i Owner's Manual (English)**, https://vcsi.sg
 | Fluids | Oil C5 0W-20, 3.3 L with filter; DOT4/HZY6; EHSF-2LV 3.0 L with filter; ethylene-glycol coolant; no plain water in the washer | 74, 227 |
 | Owner checks, storage, washing | Before-driving checks; storage > 1 month: SOC > 50%, P, wiper pad, breathable cover; wash in shade, neutral shampoo, top-down, frequent near the coast | 114, 192–194, 198–199 |
 | Fuses | Under hood, under front passenger seat, dashboard | 206–210 |
+| Diagrams added 2026-12-17 | `light_stalk.png` (pp. 71–72 figures: knob, fog ring, high beam, turn signals), `tailgate_buttons.png` (p. 60 figures: key, outside button above the plate, driver's-door switch, ① close / ② close-and-lock on the tailgate trim), `trunk_release.png` (p. 61). Numbered badges added for the captions. The p. 71 text shows the low-beam symbol for rear fog and high beam | 60–61, 71–72 |
 | Dashboard / cluster / tools legends | Numbered captions; locations of the headlight height switch (12), bill box (11) and hood release (13) read from the p9 figure | 9, 42, 54, 219 |
 
 **Not from the manual. Re-check these from time to time, since they change:**

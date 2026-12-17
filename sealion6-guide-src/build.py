@@ -297,7 +297,7 @@ def images():
     (OUT / 'img').mkdir(parents=True, exist_ok=True)
     for f in sorted(CROPS.glob('*.png')):
         im = Image.open(f).convert('RGB')
-        big = f.stem.startswith('warning_lights') or f.stem in ('cluster', 'dashboard', 'ev_mode_levers')
+        big = f.stem.startswith('warning_lights') or f.stem in ('cluster', 'dashboard', 'ev_mode_levers', 'light_stalk', 'tailgate_buttons')
         maxw = 1240 if big else 900
         if im.width > maxw:
             im = im.resize((maxw, round(im.height * maxw / im.width)), Image.LANCZOS)

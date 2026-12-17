@@ -1,11 +1,11 @@
 /* Offline support for the Sealion 6 guide. The build stamps a new version whenever content changes. */
-const VERSION = 'b1fb928a27';
+const VERSION = 'e0137c0c40';
 const CACHE = 'sealion6-guide-' + VERSION;
 const PRECACHE = [
  "./",
- "assets/app.js?v=b1fb928a27",
+ "assets/app.js?v=e0137c0c40",
  "assets/search.json",
- "assets/style.css?v=b1fb928a27",
+ "assets/style.css?v=e0137c0c40",
  "assists.html",
  "charging.html",
  "controls.html",
@@ -23,6 +23,7 @@ const PRECACHE = [
  "img/ev_mode_levers.webp",
  "img/inflator_gauge.webp",
  "img/inflator_plug.webp",
+ "img/light_stalk.webp",
  "img/mechanical_key.webp",
  "img/nfc_mirror.webp",
  "img/no_power_key.webp",
@@ -32,8 +33,10 @@ const PRECACHE = [
  "img/refuel_1.webp",
  "img/refuel_3.webp",
  "img/smart_key.webp",
+ "img/tailgate_buttons.webp",
  "img/tools.webp",
  "img/triangle.webp",
+ "img/trunk_release.webp",
  "img/v2l_adapter.webp",
  "img/warning_lights_1.webp",
  "img/warning_lights_2.webp",

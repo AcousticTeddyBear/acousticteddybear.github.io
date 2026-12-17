@@ -57,10 +57,13 @@ The tailgate opens and closes by itself. Every button works the same way: **pres
 | Button | Where | What it does |
 | --- | --- | --- |
 | **Trunk button on the key** | Fob, button 3 | **Press twice** to open. The turn signals flash twice |
-| **Outside trunk button** | On the tailgate, under the "trunk open" label | Opens it when the car is unlocked, or when you have the key with you (within about 1 m) |
-| **Trunk switch inside** | On the driver's door | **Pull once** to open. With the car on and the trunk open, **pull up** to close, and let go to stop it where it is |
-| **Close button** ① | On the open tailgate | Closes it |
-| **Close-and-lock button** ② | On the open tailgate, beside ① | With the car off and the key with you, closes the tailgate, **locks the car** and arms the alarm |
+| **Outside trunk button** | On the tailgate, just above the license plate | Opens it when the car is unlocked, or when you have the key with you (within about 1 m) |
+| **Trunk switch inside** | Low on the driver's door, toward the front | **Pull once** to open. With the car on and the trunk open, **pull up** to close, and let go to stop it where it is |
+| **Close button** ① | On the inside trim of the open tailgate | Closes it |
+| **Close-and-lock button** ② | Right beside ① | With the car off and the key with you, closes the tailgate, **locks the car** and arms the alarm |
+
+![Where the tailgate buttons are](img/tailgate_buttons.webp)
+*1 Trunk button on the key · 2 Outside button, above the license plate · 3 Trunk switch on the driver's door · 4 On the open tailgate: close ① (left) and close-and-lock ② (right)*
 
 :::tip **Low carport or garage ceiling?** Open the tailgate to the height you want and stop it there. Then **hold the trunk switch on the driver's door for more than 3 seconds** until the car beeps for 1 second. It will open only that far from now on. You can also set it under Infotainment › Vehicle Settings › Locks.
 
@@ -70,9 +73,12 @@ The tailgate opens and closes by itself. Every button works the same way: **pres
 - Before closing it with a button, make sure the doors, windows and sunroof are closed.
 - **On a slope** it can be harder to move and may drift on its own. Make sure it's fully open before you load or unload.
 - **Trunk doesn't move when you press a button?** Close it fully by hand; that resets it. Do the same after the 12V battery has been reconnected.
-- **Locked inside the trunk?** With the car off, take off the small cover on the inside trim of the tailgate and pull the release lever.
+- **Locked inside the trunk?** With the car off, take off the small cover on the inside trim of the tailgate (picture below) and pull the release lever.
 - **Don't drive with the tailgate open:** exhaust gets into the cabin. If a long load means you must, open all the windows, choose fresh air, and set the vents to face and feet. The **rear wiper won't work** until it's closed.
 - The charging plug's emergency release is behind the trunk's right-side panel. See [Plug stuck](charging.html#stopping-scheduling-and-the-port-lock).
+
+![Tailgate emergency release cover](img/trunk_release.webp)
+*The emergency release: lift off this cover on the tailgate's inside trim, then pull the lever behind it*
 
 ## Key fob battery low or dead | Dead fob
 
