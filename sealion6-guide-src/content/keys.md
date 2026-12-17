@@ -11,7 +11,7 @@ You can open the car with the smart key, an NFC card or phone, or the metal key 
 | Key | How to lock / unlock | Good to know |
 | --- | --- | --- |
 | **Smart key (fob)** | Press lock or unlock, or carry the key and press the button on either front door handle | Turn signals flash once when locking, twice when unlocking. If no door is opened within **30 seconds** of unlocking, the car locks itself again |
-| **NFC card or phone** | Hold it to the NFC mark on the **driver's side mirror** for 1–2 seconds | After unlocking with NFC you have **4 minutes** to start the car. Took longer? Hold the card or phone to the NFC mark on the **center console lid** to get another 4 minutes. Keep the NFC card with you in case your phone dies, and don't leave it on the wireless charger with your phone |
+| **NFC card or phone** | Hold it to the NFC mark on the **driver's side mirror** for 1–2 seconds | After unlocking you have **4 minutes** to start the car. See [Using your phone](#using-your-phone-instead-of-the-fob) for the steps |
 | **Metal key** | Slide the clasp on the fob and pull off the key cap. Turn the key **clockwise** to unlock | Works on the **driver's door only**. For when the fob battery is dead |
 
 ![Smart key buttons](img/smart_key.webp)
@@ -32,6 +32,36 @@ You can open the car with the smart key, an NFC card or phone, or the metal key 
 
 - Don't leave the key on the dashboard or anywhere very hot. **Keep it at least 2 m from the parked car** so it doesn't drain the batteries, and at least 25 cm from the wireless phone charger while driving.
 - The fob's lock and unlock buttons work only when the car is **off**.
+
+## Using your phone instead of the fob | Phone
+
+You can leave the fob at home. Your phone works in two separate ways:
+
+| | NFC phone key | BYD app |
+| --- | --- | --- |
+| **How it works** | Tap your phone on the car | Over the internet, from anywhere with signal |
+| **What it does** | Unlocks and locks at the driver's mirror, and lets you start the car | Locks and unlocks, **flashes the lights and sounds the horn** to find the car, turns on the A/C to pre-cool it, and shows where it is, its battery and charge level, tire pressure, and whether doors and windows are closed |
+| **Needs** | A phone whose NFC works with the car (not all do). Set it up under Infotainment › Vehicle Settings › Doors, Windows and Locks › Digital Key; the Help icon at the top right explains the steps | Internet on your phone **and** mobile signal at the car. At its 2024 launch, BYD Philippines included the connected services free for 10 years with a new car |
+
+**Every day with just your phone:**
+
+1. **Unlock:** hold the phone to the NFC mark on the **driver's side mirror** for 1–2 seconds.
+2. **Start:** within **4 minutes**, press the brake and START/STOP. Took longer? Hold the phone to the NFC mark on the **center console lid** for another 4 minutes.
+3. **Lock:** turn the car off, close the doors and tap the mirror again, or lock from the app.
+
+**Things that still need the fob nearby:**
+
+- Unlocking by pressing the **door handle button** or the **outside trunk button** while the car is locked. Once it's unlocked, the outside trunk button works without the fob.
+- The tailgate's **close-and-lock button**.
+- **Closing all the windows** by holding a button. Check the app for open windows before you lock.
+- The **find-the-car beep from the key**, and **remote start**. The app's horn and lights and its A/C control do these jobs instead.
+
+None of the sources checked for this guide say the app can open the tailgate or close the windows. Your app may have more: features vary by model, trim and software.
+
+:::warn **Keep the NFC card in your wallet.** If your phone dies, is lost or has no NFC, the card still unlocks and starts the car. Some phones can't use NFC once they shut down. The app also won't work where the car has no signal, such as some basement car parks.
+
+- Keep the fob at home, at least **2 m from the parked car**, so it doesn't drain the car's battery or its own.
+- Don't leave the NFC card on the wireless charger with your phone, or in a metal phone case.
 
 ## Locking, door buttons and child locks | Locking
 

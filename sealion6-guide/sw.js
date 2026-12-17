@@ -1,11 +1,11 @@
 /* Offline support for the Sealion 6 guide. The build stamps a new version whenever content changes. */
-const VERSION = 'e0137c0c40';
+const VERSION = 'ee11aff691';
 const CACHE = 'sealion6-guide-' + VERSION;
 const PRECACHE = [
  "./",
- "assets/app.js?v=e0137c0c40",
+ "assets/app.js?v=ee11aff691",
  "assets/search.json",
- "assets/style.css?v=e0137c0c40",
+ "assets/style.css?v=ee11aff691",
  "assists.html",
  "charging.html",
  "controls.html",

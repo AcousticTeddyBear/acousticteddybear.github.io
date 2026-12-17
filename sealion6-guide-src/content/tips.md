@@ -34,5 +34,7 @@ This is an unofficial, simplified guide. It is not affiliated with BYD. Your car
 - [BYD Cars Philippines: BYD 24/7 Hotline](https://bydcarsphilippines.com/blog/byd-24-7-hotline-roadside-support-ph): roadside numbers
 - [Expressway.ph: BYD warranty in the Philippines](https://www.expressway.ph/cars/byd/warranty): roadside coverage
 - CarGuide.PH: BYD Sealion 6 DM-i PMS cost breakdown (April 2025)
+- [Autocar Philippines: BYD Cars Philippines launches its app](https://autocar.com.ph/byd-cars-philippines-launches-innovative-app-to-enhance-vehicle-ownershi/): app remote functions and the 10-year subscription
+- [BYD (Middle East & Africa): BYD app](https://www.byd.com/mea/support/app): app remote functions
 - [Manila Bulletin: DOE says no number coding for electric, hybrid and plug-in vehicles](https://mb.com.ph/2025/10/08/doe-no-number-coding-for-electric-hybrid-plug-in-vehicles)
 - [Manila Bulletin: PNP-HPG statement on hybrid vehicle certification](https://mb.com.ph/2025/10/08/pnp-hpg-issues-statement-regarding-hybrid-vehicle-certification)
