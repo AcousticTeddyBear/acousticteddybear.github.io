@@ -1,7 +1,7 @@
 ---
 title: Emergencies
 icon: sos
-desc: Flat tire, towing, overheating, floods
+desc: Flat tire, brake failure, overheating, floods
 ---
 
 :::roadside
@@ -41,6 +41,16 @@ The kit seals **holes up to 6 mm** in the tread only. Don't use it for bigger ho
 
 ![Inflator pressure gauge](img/inflator_gauge.webp)
 *The gauge reads in hundreds of kPa. Red = under 2.0 (200 kPa), too low. Yellow = about 2.0–2.5. Green = about 2.5–3.2, the zone to aim for*
+
+## Brake failure and emergency stop | Brakes
+
+- **Emergency shutdown while driving:** hold **START/STOP for more than 3 seconds**. Turn on the hazards and stop with the brake.
+- **Brakes fail:** press and hold the **P button**. The car brakes using the parking brake. Press the brake pedal too for more stopping power. Release P to stop this braking. Use it **only in an emergency**: the car can skid, especially on curves or wet roads.
+- **Passengers must never press P** while the car is moving.
+
+:::warn **Not confirmed yet:** the BYD manual's emergency braking steps say to hold P, but another section talks about pulling a parking brake switch. Its diagrams of this car show no separate switch, so this guide says P. **Ask your BYD dealer to confirm.**
+
+:::warn After using emergency braking, if you smell burning or hear unusual noises, contact a BYD dealer right away.
 
 ## Towing | Towing
 

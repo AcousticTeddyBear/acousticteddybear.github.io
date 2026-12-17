@@ -13,8 +13,8 @@ Plug-in hybrids like the Sealion 6 DM-i are exempt from Metro Manila number codi
 
 ## Fuel, long trips and charging | Trips
 
-- **Gas:** regular unleaded 91 is fine. No need for premium.
-- **Long trips (e.g. NLEX/SCTEX to BGC):** use HEV with battery hold on the expressway, and save the battery for EV mode in city traffic.
+- **Gas:** regular unleaded 91 is fine. No need for premium. See [Fuel](charging.html#fuel-and-refueling).
+- **Long trips (e.g. NLEX/SCTEX to BGC):** use HEV with battery hold on the expressway, and save the battery for EV mode in city traffic. See [Using the modes well](driving.html#using-the-modes-well).
 - **Charging around BGC:** some malls offer free or cheap charging, such as SM Aura and Uptown Mall. Check the mall's desk or a charging app for current availability.
 - **Brownouts:** V2L can run a fan, lights or a rice cooker. Never inside an enclosed garage, because the engine may start.
 

@@ -1,13 +1,14 @@
 /* Offline support for the Sealion 6 guide. The build stamps a new version whenever content changes. */
-const VERSION = '5262074a62';
+const VERSION = 'b1fb928a27';
 const CACHE = 'sealion6-guide-' + VERSION;
 const PRECACHE = [
  "./",
- "assets/app.js?v=5262074a62",
+ "assets/app.js?v=b1fb928a27",
  "assets/search.json",
- "assets/style.css?v=5262074a62",
+ "assets/style.css?v=b1fb928a27",
  "assists.html",
  "charging.html",
+ "controls.html",
  "driving.html",
  "emergency.html",
  "icons/apple-touch-icon.png",

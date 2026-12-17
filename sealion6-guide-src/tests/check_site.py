@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urldefrag
 
 HERE = Path(__file__).resolve().parent
-PAGES = ['', 'keys.html', 'driving.html', 'assists.html', 'charging.html', 'lights.html',
+PAGES = ['', 'keys.html', 'driving.html', 'charging.html', 'controls.html', 'assists.html', 'lights.html',
          'emergency.html', 'maintenance.html', 'tips.html']
 
 
@@ -81,7 +81,7 @@ async def run(base, shots_dir):
 
         print('Search')
         await page.goto(base)
-        for term in ['tire', 'v2l', 'coding', 'nfc', 'overheat']:
+        for term in ['tire', 'v2l', 'coding', 'nfc', 'overheat', 'tailgate', 'wiper', 'window lock', 'hood']:
             await page.fill('#q', term)
             await page.wait_for_timeout(250)
             check(await page.locator('#results .group a').count() > 0, f'search "{term}" finds results')

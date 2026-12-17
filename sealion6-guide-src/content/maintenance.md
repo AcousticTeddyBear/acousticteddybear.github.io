@@ -69,13 +69,6 @@ Based on the manual's checks. Do these at least **once a month**:
 - **Under the car:** no leaks of fuel, oil or coolant (water dripping from the A/C is normal)
 - **Lights, seat belts and wipers** working; replace wiper blades about every 6 months
 
-## Battery care | Battery
-
-- Charge soon after driving, and plug in when the battery bar reaches red.
-- **Charge to full at least once a week.**
-- Every **6 months**, do one full charge and full run-down, or have the dealer do a capacity test, so the battery gauge stays accurate.
-- The small 12V battery is a lithium (LFP) battery that the car keeps charged from the main battery, so you don't need to disconnect it for long parking.
-
 ## Long parking and washing | Care
 
 **Parked for more than a month:**
@@ -83,6 +76,7 @@ Based on the manual's checks. Do these at least **once a month**:
 - Leave the high-voltage battery at about **50–60%**, and charge it at least once a month. (The manual says 40–60% when parked over 7 days, and over 50% for storage.)
 - **Over 3 months:** first charge it to 100%, then run it down to 50–60%.
 - Keep the key well away from the car.
+- The small 12V battery is a lithium (LFP) battery that the car keeps charged from the main battery, so you don't need to disconnect it.
 - Park in a garage or well-ventilated spot; if indoors, leave one window open slightly.
 - Clean and dry the car, leave it in P and prop a pad under the front wiper arms.
 - Use a **breathable car cover**, not plastic.

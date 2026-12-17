@@ -1,7 +1,7 @@
 ---
-title: Keys & Starting
+title: Keys, Doors & Trunk
 icon: key
-desc: Smart key, NFC, dead fob, parking
+desc: Smart key, locking, power tailgate, dead fob
 ---
 
 ## Smart key, NFC and metal key | Keys
@@ -15,10 +15,14 @@ You can open the car with the smart key, an NFC card or phone, or the metal key 
 | **Metal key** | Slide the clasp on the fob and pull off the key cap. Turn the key **clockwise** to unlock | Works on the **driver's door only**. For when the fob battery is dead |
 
 ![Smart key buttons](img/smart_key.webp)
-*1 Lock · 2 Unlock · 3 Open trunk (press twice) · 4 START/STOP · 5 Indicator light*
+*1 Lock · 2 Unlock · 3 Trunk (press twice) · 4 START/STOP · 5 Indicator light*
 
-- **Can't find the car?** When it's locked, press lock again. The car sounds a long beep and flashes its signals 15 times.
-- **Left the windows open?** With the car off, press and hold lock to close all four. Check that nobody's in the way.
+| Fob button | Press | Press and hold |
+| --- | --- | --- |
+| **Lock** | Locks all doors. Already locked? Press again to **find the car**: a long beep and 15 flashes | Closes all four windows (car off). Check that nobody's in the way |
+| **Unlock** | Unlocks all doors | Opens all four windows, **only if you turn it on** under Infotainment › Vehicle Settings › Locks |
+| **Trunk** | **Press twice** to open the power tailgate. See [Trunk](#trunk-power-tailgate) | |
+| **START/STOP** | | **Remote start** (on cars that support it): the turn signals flash 3 times. Hold again to turn the car off. **Not in a closed garage**; the engine may start |
 
 ![Taking the metal key out of the fob](img/mechanical_key.webp)
 *Slide the clasp (1), then pull off the key cap (2)*
@@ -26,20 +30,49 @@ You can open the car with the smart key, an NFC card or phone, or the metal key 
 ![NFC mark on the driver's side mirror](img/nfc_mirror.webp)
 *Tap your NFC card or phone on the mark on the driver's side mirror*
 
-- All doors **lock automatically above 8 km/h**, and when you turn the car off.
-- **Remote start** (on cars that support it): press and hold START/STOP on the key. The turn signals flash 3 times. Hold it again to turn the car off. Handy for cooling the cabin first. **Don't use it in a closed garage**; the engine may start.
-- **Car won't unlock after sitting a long time?** The small 12V battery may be asleep. Press the button on the **front-left door handle** to wake it, then unlock.
 - Don't leave the key on the dashboard or anywhere very hot. **Keep it at least 2 m from the parked car** so it doesn't drain the batteries, and at least 25 cm from the wireless phone charger while driving.
+- The fob's lock and unlock buttons work only when the car is **off**.
 
-## Starting the car | Starting
+## Locking, door buttons and child locks | Locking
 
-1. Make sure the car is in **P** (or N).
-2. With the key inside, press the **brake pedal** and press **START/STOP**.
-3. The car is ready when the **OK** light comes on on the instrument cluster.
+**Door handle button.** Carry the key and press the button on either **front door handle** to lock or unlock. **Press and hold** it to close all four windows. If a door, the hood or the trunk is still open when you lock, the horn sounds once and the signals don't flash.
 
-:::tip The car won't detect the key if it's on the floor, in a cup holder, in the trunk or in the right glovebox. Keep it in your pocket or bag.
+**Locking from inside.** The **lock and unlock buttons on the driver's door** lock or unlock every door; the lock button lights up when locked. When locked, pull an inside handle once to unlock that door, then again to open it. See [Driver's door switches](controls.html#driver-s-door-switches).
 
-**Won't start normally?** With the car off, in P or N and the key inside, hold **START/STOP for more than 15 seconds**.
+**It locks by itself:**
+
+- All doors lock **above 8 km/h**, and when you turn the car off.
+- If you unlock but don't open a door within **30 seconds**, it locks again.
+
+**It unlocks by itself:** after a strong impact (depending on the crash), and if you lock the key inside with the trunk closed, so you can't lock yourself out.
+
+**Child locks** are small latches on the edges of the two rear doors. When set, those doors open only from the outside. Use them whenever a child sits in the back.
+
+**Car won't unlock after sitting a long time?** The small 12V battery may be asleep. Press the button on the **front-left door handle** to wake it, then unlock.
+
+## Trunk (power tailgate) | Trunk
+
+The tailgate opens and closes by itself. Every button works the same way: **press once while it's moving to stop it, and press again to send it the other way.**
+
+| Button | Where | What it does |
+| --- | --- | --- |
+| **Trunk button on the key** | Fob, button 3 | **Press twice** to open. The turn signals flash twice |
+| **Outside trunk button** | On the tailgate, under the "trunk open" label | Opens it when the car is unlocked, or when you have the key with you (within about 1 m) |
+| **Trunk switch inside** | On the driver's door | **Pull once** to open. With the car on and the trunk open, **pull up** to close, and let go to stop it where it is |
+| **Close button** ① | On the open tailgate | Closes it |
+| **Close-and-lock button** ② | On the open tailgate, beside ① | With the car off and the key with you, closes the tailgate, **locks the car** and arms the alarm |
+
+:::tip **Low carport or garage ceiling?** Open the tailgate to the height you want and stop it there. Then **hold the trunk switch on the driver's door for more than 3 seconds** until the car beeps for 1 second. It will open only that far from now on. You can also set it under Infotainment › Vehicle Settings › Locks.
+
+**Good to know:**
+
+- **It stops and reverses if it hits something**, but don't count on that: keep hands, heads and children clear, and warn people nearby.
+- Before closing it with a button, make sure the doors, windows and sunroof are closed.
+- **On a slope** it can be harder to move and may drift on its own. Make sure it's fully open before you load or unload.
+- **Trunk doesn't move when you press a button?** Close it fully by hand; that resets it. Do the same after the 12V battery has been reconnected.
+- **Locked inside the trunk?** With the car off, take off the small cover on the inside trim of the tailgate and pull the release lever.
+- **Don't drive with the tailgate open:** exhaust gets into the cabin. If a long load means you must, open all the windows, choose fresh air, and set the vents to face and feet. The **rear wiper won't work** until it's closed.
+- The charging plug's emergency release is behind the trunk's right-side panel. See [Plug stuck](charging.html#stopping-scheduling-and-the-port-lock).
 
 ## Key fob battery low or dead | Dead fob
 
@@ -55,16 +88,3 @@ You can open the car with the smart key, an NFC card or phone, or the metal key 
 *Hold the dead fob against this mark (arrow) to start the car*
 
 **To lock up with a dead fob:** open each of the other three doors, push down the white slider on its edge with the metal key, and close it. Then lift and hold the driver's door handle, turn the metal key **counterclockwise** and check every door.
-
-## Parking | Parking
-
-1. Come to a **complete stop**, keeping your foot on the brake.
-2. Press the **P button**. The parking brake (EPB) sets itself when you press P or turn the car off. The EPB light comes on on the cluster.
-3. Turn the car off and take the key with you.
-
-![Gear selector and P button](img/p_button.webp)
-*The gear lever (push or pull for R, N, D; it springs back to the middle) and the P button below it*
-
-- Without the brake pressed, the car **creeps slowly in R or D**.
-- Never press P or shift into R while moving.
-- The parking brake releases by itself when you shift from P into D or R.

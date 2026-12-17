@@ -37,11 +37,12 @@ desc: Home & public charging, V2L, refueling
 - **Plug stuck?** Try unlocking a few more times first. If it still won't come out, open the trunk, find the release cable on the right-side panel, unclip it and pull. Clip it back afterwards.
 - **Scheduled charging:** Infotainment › New Energy › Smart Charging › Reservation Charging, then set the start time and days. It's **made for BYD AC chargers**. Turn it off on other chargers, or charging may not start.
 
-## Charging habits and safety | Habits
+## Charging habits and battery care | Habits
 
 - Charge soon after driving, while the battery is still warm.
 - Plug in when the battery bar reaches the red zone.
 - **Charge to full at least once a week** to keep the battery in good condition.
+- Every **6 months**, do one full charge and full run-down, or have the dealer do a capacity test, so the battery gauge stays accurate.
 - **Not driving for more than 7 days?** Leave the battery at about 50–60%, and charge it **at least once a month**. See [long parking](maintenance.html#long-parking-and-washing).
 - Don't charge during thunderstorms or with wet hands, and don't touch exposed metal on the plug or port.
 - Never drive off with the cable connected.
